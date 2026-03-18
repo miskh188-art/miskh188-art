@@ -1,6 +1,6 @@
 <!-- ================= HERO ================= -->
 
-<h1 align="center">👋 Hello, I'm <span style="color:#00F7FF;">Chum Veha</span></h1>
+<h1 align="center">👋 Hello, I'm <span style="color:#00F7FF;">MIS KH/span></h1>
 <h3 align="center">💼 Web Developer | PHP • ASP.NET (C#) • Database Specialist</h3>
 
 <p align="center">
